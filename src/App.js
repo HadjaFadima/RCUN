@@ -9,7 +9,7 @@ function App() {
 const { addTodo,toggleTodo, todos}=UseTodo();
 
   return (
-    <div className="">
+    <div className=" rounded-none m-6">
      <TodoForm onadd={addTodo} /> 
      <Todolist todos={todos} ontoggle={toggleTodo} /> 
     </div>
